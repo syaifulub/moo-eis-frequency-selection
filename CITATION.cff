@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the three data records."
+title: "Multi-Objective Frequency Selection for Impedance Monitoring of Barrier Tissue Models: analysis code"
+type: software
+version: "1.0.0"
+date-released: "2026-12-08"
+license: MIT
+repository-code: "https://github.com/syaifulub/moo-eis-frequency-selection"
+authors:
+  - family-names: Anam
+    given-names: Syaiful
+    affiliation: "Universitas Brawijaya"
+    email: syaiful@ub.ac.id
+    orcid: "https://orcid.org/0000-0002-6627-0084"
+  - family-names: Zarkasi
+    given-names: Ahmad
+    affiliation: "Department of Physics, FMIPA, Universitas Mulawarman"
+    email: ahmad.zarkasi@fmipa.unmul.ac.id
+    orcid: "https://orcid.org/0000-0002-9358-306X"
+  - family-names: Jamaluddin
+    given-names: Ahmad Hakiim
+    affiliation: "Department of Mathematics and Statistics, Faculty of Science, Universiti Putra Malaysia"
+    orcid: "https://orcid.org/0000-0002-1715-6912"
+keywords:
+  - electrical impedance spectroscopy
+  - organ-on-chip
+  - frequency selection
+  - multi-objective optimization
+  - SMS-EMOA
+  - model misspecification
+references:
+  - type: dataset
+    title: "EISdata (lung organ-on-chip impedance spectra), version v2"
+    authors:
+      - family-names: Marrero
+        given-names: Denise
+    publisher:
+      name: Zenodo
+    year: 2025
+    doi: 10.5281/zenodo.18019171
+  - type: dataset
+    title: "Real-time monitoring of epithelial barrier function by impedance spectroscopy in a microfluidic platform"
+    authors:
+      - family-names: Fernandes
+        given-names: Joao
+    publisher:
+      name: University of Southampton
+    year: 2022
+    doi: 10.5258/SOTON/D2138
+  - type: software
+    title: "memResolvedEEIS"
+    authors:
+      - name: "Forest Lab, Georgia Institute of Technology"
+    url: "https://github.com/chien0507/memResolvedEEIS"

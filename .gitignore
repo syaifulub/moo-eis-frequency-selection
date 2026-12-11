@@ -1,0 +1,8 @@
+work/
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+data/EISdata.xlsx
+data/soton/
+*.lock

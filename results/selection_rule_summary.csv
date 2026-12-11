@@ -1,0 +1,6 @@
+set,nP,bP_better,bP_worse,pP_better,pP_worse,nB,bB_better,bB_worse,pB_better,pB_worse
+Lung (in-regime folds),54,5,15,2,2,54,15,1,1,6
+"Airway, all blocks",15,5,2,6,0,15,13,0,7,0
+"Airway, X2+X3",15,6,0,6,0,15,13,0,8,0
+"Chip, within cell line",12,2,4,2,0,12,1,0,0,0
+"Chip, across cell lines",12,0,11,0,1,12,0,5,0,0

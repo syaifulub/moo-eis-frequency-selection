@@ -1,0 +1,15 @@
+
+import os
+from pathlib import Path
+exec((Path(__file__).resolve().parents[1]/'src'/'moo_lib.py').read_text())
+OUTD = C/'fronts_lung'; OUTD.mkdir(exist_ok=True)
+GRIDS = {"grid28": np.arange(NF), "gridG": G_IDX}; t0 = time.time()
+for gname, gidx in GRIDS.items():
+    for fo, (tr, te) in FOLDS.items():
+        fn = OUTD/f"{gname}_{fo}.pkl"
+        if fn.exists(): continue
+        P = precompute_Z(F[gidx], [ZOBS[l-1][gidx] for l in tr])
+        runs = [run_nsga(P, s) for s in (1, 2, 3)]; Wf, Ff = pooled_front(runs)
+        assert (Wf[:, 0] > 0).all() and (Wf[:, -1] > 0).all()
+        pickle.dump(dict(runs=runs, Wf=Wf, Ff=Ff, train=tr, test=te), open(fn, "wb"))
+        print(gname, fo, "front", len(Ff), "weighted", int((Wf.max(1) > 1).sum()), "%.0fs" % (time.time()-t0), flush=True)
